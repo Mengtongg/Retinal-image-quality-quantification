@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/Image_quality_quantification.egg-info/PKG-INFO
+src/Image_quality_quantification.egg-info/SOURCES.txt
+src/Image_quality_quantification.egg-info/dependency_links.txt
+src/Image_quality_quantification.egg-info/requires.txt
+src/Image_quality_quantification.egg-info/top_level.txt
