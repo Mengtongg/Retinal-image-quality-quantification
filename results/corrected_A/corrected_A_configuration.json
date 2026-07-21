@@ -1,0 +1,10 @@
+{
+    "roi_fraction": 0.25,
+    "overlap": 0.5,
+    "max_frequency": 0.5,
+    "candidate_low": 0.02,
+    "candidate_high": 0.45,
+    "background_sigma": 5.0,
+    "min_prominence": 0.01,
+    "min_width_bins": 1.0
+}

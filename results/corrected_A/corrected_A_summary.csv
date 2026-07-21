@@ -1,0 +1,2 @@
+image_name,image_height,image_width,roi_fraction,overlap,candidate_low,candidate_high,background_sigma,min_prominence,min_width_bins,total_rois,valid_rois,valid_fraction,median_peak_frequency,mean_peak_frequency,standard_deviation_peak_frequency,median_spacing_pixels,mean_spacing_pixels,standard_deviation_spacing_pixels,empirical_band_low,empirical_band_high
+corrected_A,375,355,0.25,0.5,0.02,0.45,5.0,0.01,1.0,56,56,1.0,0.11931818181818182,0.12012987012987016,0.049359969293324875,8.380952380952381,8.991008078446402,2.0660437004142596,0.06897809068902629,0.16704814042239083

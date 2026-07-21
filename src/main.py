@@ -539,7 +539,7 @@ def remove_frequency_background(
         residual,
     )
 
-
+'''
 def detect_automatic_peak(
     frequency: np.ndarray,
     residual: np.ndarray,
@@ -701,6 +701,7 @@ def detect_automatic_peak(
         ),
     )
 
+'''
 
 # ============================================================
 # File saving

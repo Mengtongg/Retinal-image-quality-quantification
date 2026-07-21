@@ -1,0 +1,31 @@
+{
+    "roi_id": 1,
+    "roi_name": "corrected_A1",
+    "x": 0,
+    "y": 0,
+    "width": 89,
+    "height": 94,
+    "automatic_peak_result": {
+        "valid": true,
+        "reason": "Most prominent candidate peak selected",
+        "selected_peak_frequency": 0.09659090909090909,
+        "selected_spacing_pixels": 10.352941176470589,
+        "left_frequency": 0.07828486770721482,
+        "right_frequency": 0.15161348914701903,
+        "prominence": 0.48264374993906634,
+        "width_bins": 6.45291868670277,
+        "width_frequency": 0.0733286214398042,
+        "all_peak_frequencies": [
+            0.09659090909090909,
+            0.30113636363636365,
+            0.35795454545454547,
+            0.4147727272727273
+        ],
+        "all_peak_prominences": [
+            0.48264374993906634,
+            0.028861490234900034,
+            0.10169094571554571,
+            0.0645519420721754
+        ]
+    }
+}
