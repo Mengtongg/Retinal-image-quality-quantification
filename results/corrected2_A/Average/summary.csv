@@ -1,2 +1,0 @@
-number_of_rois,roi_fraction,overlap,number_of_angles,low_cutoff_cycles_per_pixel,high_cutoff_cycles_per_pixel,noise_min_frequency,signal_mean_absolute_derivative,noise_mean_absolute_derivative,snr_db,mean_subtraction_applied,smoothing_or_filter_applied,polar_transform_applied_to_each_roi,polar_transform_applied_after_fft_averaging
-56,0.25,0.5,360,0.03,0.35,0.01,429275447.369915,20273264679.533348,-16.74187640893762,False,False,False,True
